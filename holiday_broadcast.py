@@ -31,7 +31,7 @@ except Exception as e:
     logger.critical(f"初始化 LineBotApi (Holiday) 失敗: {e}", exc_info=True)
     exit(1)
 
-GEMINI_API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent"
+GEMINI_API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
 
 # --- 日期格式化函數 ---
 def format_date_and_day(datetime_obj):

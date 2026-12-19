@@ -1,5 +1,7 @@
-# 小雲的校曆和假日預覽
+# 小雲的校曆與假日預覽
 
-這個儲存庫只預覽公開內容。GitHub Actions 在更新或手動執行時產生預覽，不會讀取 LINE 金鑰或傳訊息。舊的廣播排程已整併到[單人推播庫](https://github.com/turtlelalala/XiaoYun-Line-bot-Pusher)，預設關閉。
+推送程式碼或手動執行 GitHub Actions 時，列出今天和未來 31 天收錄的台灣假日及台大校務日程。日期按台北時間，跨日活動只列起始日。當天另列進行中的活動。
 
-日期依台北時間，使用[已固定版本的主程式](https://github.com/turtlelalala/XiaoYun-Line-bot/tree/f192ce072064f4e8fd5929341437021eacc2afd5)。每年更新行事曆時，請同步更新 workflow 內的版本。
+資料取自主程式的 [calendar.mjs](https://github.com/turtlelalala/XiaoYun-Line-bot/tree/43c0068a1fd41a7b38661e942bda8bd2c825a733/src)。收錄[台大 115 學年度](https://m.ntu.edu.tw/service/calendar/v30/calendar.html)的教學重點及[政府辦公日曆](https://www.dgpa.gov.tw/information?pid=12983&uid=41)的 2026、2027 年假日。個別課程以老師公告為準。
+
+這個預覽不讀個人日期、名單或金鑰，也沒有發送權限。節日提醒只由 Worker 和[早報備援庫](https://github.com/turtlelalala/XiaoYun-Line-bot-Pusher)併入主收件人的早報。主程式校曆更新後，同步更新 workflow 版本與上方連結。將固定版本放在 core 目錄，使用 Node 24 執行 `node preview.mjs`。
